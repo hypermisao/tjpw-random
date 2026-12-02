@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>東京女子プロレス ランダム選手紹介</title>
+  <meta property="og:title" content="東京女子プロレス ランダム選手紹介" />
+  <meta property="og:description" content="リンクを踏むとランダムで1人の選手プロフィールへ移動します！" />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary" />
+  <script>
+    const urls = [
+      "https://www.tjpw.jp/wrestlers/67bd0534f4928c0002fe678d",
+      "https://www.tjpw.jp/wrestlers/67bd0548f4928c0002fe67c1",
+      "https://www.tjpw.jp/wrestlers/67bd053ff4928c0002fe67a5"
+    ];
+
+    const randomUrl = urls[Math.floor(Math.random() * urls.length)];
+    window.location.replace(randomUrl);
+  </script>
+</head>
+<body>
+  <p>移動しない場合は<a href="https://www.tjpw.jp/wrestlers">こちら</a>をタップしてください。</p>
+</body>
+</html>
